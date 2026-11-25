@@ -67,6 +67,19 @@ export const highlightProjects: Project[] = [
 
 export const projects: Project[] = [
   {
+    title: "Touchpoint",
+    description:
+      "Built at Hack Western 13. An AI greeter for sponsor booths: it recognizes students from a sourced directory of 391 attendees, talks with them by voice, then searches every sponsor's job portal and emails each one real roles that fit before they reach the next table.",
+    eyebrow: "Hackathon / Agents",
+    imageUrl: "/touchpoint.jpg",
+    imageFit: "cover",
+    links: [
+      { label: "Demo", url: "https://www.youtube.com/watch?v=k4spTbfM8lw" },
+      { label: "Devpost", url: "https://devpost.com/software/touchpoint-7uo2jy" },
+      { label: "GitHub", url: "https://github.com/PragalvhaSharma/touchpoint" },
+    ],
+  },
+  {
     title: "Self Evolving MCP Server",
     description:
       "A demo of an agentic system that inspects, extends, and evolves its own capabilities over time.",
