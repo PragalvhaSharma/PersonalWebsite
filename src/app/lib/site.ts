@@ -69,7 +69,7 @@ export const projects: Project[] = [
   {
     title: "Touchpoint",
     description:
-      "Built at Hack Western 13. An AI greeter for sponsor booths: it recognizes students from a sourced directory of 391 attendees, talks with them by voice, then searches every sponsor's job portal and emails each one real roles that fit before they reach the next table.",
+      "Built at Hack Western 13. An AI booth greeter that recognizes students, chats by voice, and emails each one sponsor roles that fit.",
     eyebrow: "Hackathon / Agents",
     imageUrl: "/touchpoint.jpg",
     imageFit: "cover",
