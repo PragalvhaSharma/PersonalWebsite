@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Source for public/thingiverse.png (1600x900), the Thingiverse card on the work page.
+     One line is 23 cents, the median print cost. 59 lines are about $13.50, the median price.
+     Render with headless Chrome: window-size=1600,900, screenshot to public/thingiverse.png. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        width: 1600px;
+        height: 900px;
+        overflow: hidden;
+        background: #ece7dc;
+      }
+      text {
+        font-family: "Newsreader", serif;
+        fill: #1c1914;
+        letter-spacing: -0.03em;
+      }
+    </style>
+  </head>
+  <body>
+    <svg id="art" width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+      <text x="130" y="205" font-size="92">The median</text>
+      <text x="130" y="305" font-size="92">car part</text>
+      <text x="130" y="810" font-size="92"><tspan fill="#0d7a5f" font-weight="500">23¢</tspan> to print</text>
+      <text x="850" y="810" font-size="92"><tspan font-weight="500">$13.50</tspan> to buy</text>
+    </svg>
+    <script>
+      const svg = document.getElementById("art");
+      const base = 690;
+      const pitch = 9.5;
+      const line = (x, i, color) => {
+        const wobble = Math.sin(i * 2.4) * 2.5;
+        const r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+        const attrs = { x: x + wobble, y: base - i * pitch, width: 620, height: 6.5, rx: 3.25, fill: color };
+        for (const [k, v] of Object.entries(attrs)) r.setAttribute(k, v);
+        svg.append(r);
+      };
+      line(130, 0, "#0d7a5f");
+      for (let i = 0; i < 59; i++) line(850, i, "#1c1914");
+    </script>
+  </body>
+</html>
