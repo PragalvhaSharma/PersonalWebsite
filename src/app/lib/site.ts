@@ -37,17 +37,6 @@ export const navItems = [
 
 export const highlightProjects: Project[] = [
   {
-    title: "Thingiverse Car Parts Study",
-    description:
-      "First-author preprint with Prof. Joshua Pearce. My pipeline evaluated 9,000+ car-part designs on Thingiverse, the world's largest 3D printing directory. Across the 4,300+ with a real match in stores, the median part costs 23 cents to print and about $13.50 to buy, for an estimated $29 million in total savings.",
-    eyebrow: "Highlight / Research",
-    imageUrl: "/thingiverse.png",
-    links: [
-      { label: "Paper", url: "https://doi.org/10.20944/preprints202612.0657.v1" },
-      { label: "GitHub", url: "https://github.com/PragalvhaSharma/thingiverse-car-parts-savings" },
-    ],
-  },
-  {
     title: "NASA/NSS Space Settlement Contest",
     description:
       "First-place global finish, beating 26,725 students across 19 countries with a future habitat submission.",
@@ -72,6 +61,17 @@ export const highlightProjects: Project[] = [
     links: [
       { label: "Result", url: "https://twitter.com/xai/status/1997875261669621787" },
       { label: "GitHub", url: "https://github.com/PragalvhaSharma/XaiHackthon" },
+    ],
+  },
+  {
+    title: "Thingiverse Car Parts Study",
+    description:
+      "First-author preprint with Prof. Joshua Pearce. 3D printing car parts from Thingiverse has saved people an estimated $29 million.",
+    eyebrow: "Highlight / Research",
+    imageUrl: "/thingiverse.png",
+    links: [
+      { label: "Paper", url: "https://doi.org/10.20944/preprints202612.0657.v1" },
+      { label: "GitHub", url: "https://github.com/PragalvhaSharma/thingiverse-car-parts-savings" },
     ],
   },
 ];
