@@ -39,7 +39,7 @@ export const highlightProjects: Project[] = [
   {
     title: "NASA/NSS Space Settlement Contest",
     description:
-      "First-place global finish, beating 26,725 students across 19 countries with a future habitat submission.",
+      "First place, Grade 12 category, in a contest of 26,725 students from 19 countries, with a future habitat submission.",
     eyebrow: "Highlight / Research",
     imageUrl: "/NASA.png",
     links: [
@@ -54,7 +54,7 @@ export const highlightProjects: Project[] = [
   {
     title: "GrokHunt",
     description:
-      "Won the xAI Hackathon (retweeted by Elon :)). A Grok-powered talent hunter that finds high-signal people on X and sends personalized outreach through an AI interviewer flow.",
+      "Second place, recruiter track, xAI Hackathon (retweeted by Elon :)). A Grok-powered talent hunter that finds high-signal people on X and sends personalized outreach through an AI interviewer flow.",
     eyebrow: "Highlight / xAI",
     imageUrl: "/Grok.jpeg",
     imageFit: "contain",

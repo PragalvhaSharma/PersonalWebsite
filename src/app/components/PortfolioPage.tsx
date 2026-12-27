@@ -71,7 +71,7 @@ const projects: Project[] = [
   {
     title: "NASA/NSS Space Settlement Contest",
     description:
-      "First-place global finish in the NASA/NSS contest, beating 26,725 students across 19 countries with a future habitat submission.",
+      "First place, Grade 12 category, in a contest of 26,725 students from 19 countries, with a future habitat submission.",
     imageUrl: "/NASA.png",
     eyebrow: "Competition / Research",
     links: [
@@ -438,7 +438,7 @@ export default function PortfolioPage({ blogPosts = [] }: { blogPosts?: Substack
                     Recent Win
                   </p>
                   <p className="mt-2 font-headline text-2xl text-[var(--color-text-strong)]">
-                    2nd at xAI Hackathon
+                    2nd in xAI Hackathon recruiter track
                   </p>
                 </div>
                 <div>
@@ -446,7 +446,7 @@ export default function PortfolioPage({ blogPosts = [] }: { blogPosts?: Substack
                     Track Record
                   </p>
                   <p className="mt-2 font-headline text-2xl text-[var(--color-text-strong)]">
-                    NASA global first place
+                    1st in Grade 12, NASA/NSS contest
                   </p>
                 </div>
               </div>

@@ -20,7 +20,7 @@ const plex = IBM_Plex_Sans({
 
 const siteTitle = "Pragalvha Sharma";
 const siteDescription =
-  "AI Operations Engineering Intern at Opendoor. Computer Science at Western and business at Ivey. Won the xAI Hackathon with GrokHunt and placed 1st globally in the NASA/NSS Space Settlement Contest.";
+  "AI Operations Engineering Intern at Opendoor. Computer Science at Western and business at Ivey. Second place in the xAI Hackathon's recruiter track with GrokHunt, and first place in the Grade 12 category of the international NASA/NSS Space Settlement Contest.";
 
 // These tags control the preview card that LinkedIn, iMessage, X, and Slack show when the
 // link is shared. Without them, LinkedIn guesses from the page body and picks a random post.
@@ -29,7 +29,7 @@ const siteDescription =
 // scripts/render-og-video.mjs.
 // Bump the ?v= query when either file changes so link preview caches fetch the new one.
 const siteUrl = "https://www.pragalvha.com";
-const ogImage = "/og-image.png?v=2";
+const ogImage = "/og-image.png?v=3";
 const ogVideo = `${siteUrl}/og-video.mp4?v=4`;
 
 export const metadata: Metadata = {
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "Pragalvha Sharma: AI at Opendoor, xAI Hackathon winner, 1st globally in the NASA/NSS Space Settlement Contest",
+        alt: "Pragalvha Sharma: AI at Opendoor, 2nd in the xAI Hackathon recruiter track, 1st in Grade 12 in the NASA/NSS Space Settlement Contest",
       },
     ],
     videos: [
